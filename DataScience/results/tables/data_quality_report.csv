@@ -1,0 +1,16 @@
+check,value,status,note
+missing values in raw file,0.000000,PASS,
+sales values with thousands separator,2630.000000,WARN,Parsed explicitly by parse_number()
+fully duplicated rows,0.000000,PASS,
+repeated order_id + product_id lines,38.000000,WARN,Kept: rows differ in other columns
+order_id shared by more than one customer,659.000000,WARN,order_id is not a unique order key; kept together in bootstrap and splits
+order_id spanning more than one year,0.000000,PASS,
+lines with zero or negative sales,1.000000,WARN,Sales is rounded to whole units; margin left empty for these
+quantity below 1 or not whole,0.000000,PASS,
+ship date before order date,0.000000,PASS,
+year column disagrees with order date,0.000000,PASS,
+negative implied cost,0.000000,PASS,
+categories,3.000000,PASS,
+sub-categories,17.000000,PASS,
+distinct discount levels,23.000000,PASS,
+maximum discount,0.850000,PASS,

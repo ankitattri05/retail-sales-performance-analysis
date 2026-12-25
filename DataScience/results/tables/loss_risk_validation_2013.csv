@@ -1,0 +1,7 @@
+approach,country_feature,settings,threshold,true_negative,false_positive,false_negative,true_positive,precision,recall,f1,roc_auc,pr_auc,loss_value_captured_share,lines_flagged,flagged_share,actual_loss_rate
+Rule: discount above 20%,not used,fixed,,10166,312,627,2694,0.896208,0.811201,0.851588,0.970752,0.909785,0.916960,3006,0.217842,0.240670
+Rule: sub-category break-even,not used,fixed,,10221,257,721,2600,0.910046,0.782897,0.841696,0.972597,0.929102,0.909224,2857,0.207044,0.240670
+Logistic Regression,included,{'C': 0.1},0.567089,10198,280,657,2664,0.904891,0.802168,0.850439,0.977269,0.936545,0.914371,2944,0.213349,0.240670
+Logistic Regression,excluded,{'C': 0.1},0.357688,10062,416,554,2767,0.869306,0.833183,0.850861,0.977183,0.936413,0.933014,3183,0.230669,0.240670
+Random Forest,included,{'min_samples_leaf': 5},0.444582,10070,408,550,2771,0.871658,0.834387,0.852615,0.979294,0.940173,0.934312,3179,0.230379,0.240670
+Random Forest,excluded,{'min_samples_leaf': 20},0.395485,10099,379,570,2751,0.878914,0.828365,0.852891,0.979303,0.940528,0.931346,3130,0.226828,0.240670

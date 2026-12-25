@@ -1,0 +1,2 @@
+best_rule,best_model,best_model_country_feature,f1_gain_on_2013,pr_auc_gain_on_2013,required_gain,selected,selected_country_feature
+Rule: discount above 20%,Random Forest,excluded,0.001303,0.030744,0.020000,Rule: discount above 20%,not used

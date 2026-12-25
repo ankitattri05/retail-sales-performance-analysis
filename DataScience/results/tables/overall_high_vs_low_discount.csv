@@ -1,0 +1,2 @@
+comparison,n_high,n_low,u_statistic,p_value,cliffs_delta,median_margin_high_pct,median_margin_low_pct,margin_diff_pp,margin_diff_low,margin_diff_high,loss_rate_diff_pp,loss_rate_diff_low,loss_rate_diff_high
+above 30% vs 30% or less,10360,40929,9489999.500000,0.000000,-0.955238,-55.635427,24.120000,-71.663518,-74.057942,-69.160189,85.210657,84.594071,85.785203

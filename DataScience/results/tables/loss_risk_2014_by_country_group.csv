@@ -1,0 +1,13 @@
+approach,country_feature,country_group,true_negative,false_positive,false_negative,true_positive,precision,recall,f1,roc_auc,pr_auc,loss_value_captured_share,lines_flagged,flagged_share,actual_loss_rate
+Rule: discount above 20%,not used,always above 30% countries,0,128,0,1591,0.925538,1.000000,0.961329,0.835432,0.975947,1.000000,1719,1.000000,0.925538
+Rule: discount above 20%,not used,all other countries,12824,268,789,1931,0.878126,0.709926,0.785119,0.959756,0.841728,0.876403,2199,0.139072,0.172021
+Rule: sub-category break-even,not used,always above 30% countries,3,125,33,1558,0.925728,0.979258,0.951741,0.815328,0.983037,0.996449,1683,0.979058,0.925538
+Rule: sub-category break-even,not used,all other countries,12878,214,842,1878,0.897706,0.690441,0.780549,0.964541,0.876329,0.864939,2092,0.132305,0.172021
+Logistic Regression,included,always above 30% countries,0,128,0,1591,0.925538,1.000000,0.961329,0.831174,0.985311,1.000000,1719,1.000000,0.925538
+Logistic Regression,included,all other countries,12869,223,848,1872,0.893556,0.688235,0.777570,0.970837,0.887613,0.862076,2095,0.132494,0.172021
+Logistic Regression,excluded,always above 30% countries,0,128,0,1591,0.925538,1.000000,0.961329,0.823200,0.984402,1.000000,1719,1.000000,0.925538
+Logistic Regression,excluded,all other countries,12734,358,732,1988,0.847400,0.730882,0.784840,0.970578,0.885907,0.890693,2346,0.148368,0.172021
+Random Forest,included,always above 30% countries,0,128,0,1591,0.925538,1.000000,0.961329,0.837052,0.985837,1.000000,1719,1.000000,0.925538
+Random Forest,included,all other countries,12680,412,706,2014,0.830173,0.740441,0.782744,0.973914,0.895458,0.892725,2426,0.153428,0.172021
+Random Forest,excluded,always above 30% countries,0,128,0,1591,0.925538,1.000000,0.961329,0.844094,0.986507,1.000000,1719,1.000000,0.925538
+Random Forest,excluded,all other countries,12679,413,702,2018,0.830111,0.741912,0.783537,0.974038,0.896213,0.891329,2431,0.153744,0.172021

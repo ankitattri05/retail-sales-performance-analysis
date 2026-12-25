@@ -1,0 +1,2 @@
+comparison,f1_gap,ci_low,ci_high
+Random Forest (excluded country) minus Rule: discount above 20%,-0.002906,-0.006545,0.000818

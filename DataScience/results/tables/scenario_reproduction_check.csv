@@ -1,0 +1,3 @@
+metric,actual_total,scenario_total,largest_line_difference,status
+sales,12642905.000000,12642905.000000,0.000000,PASS
+profit,1469034.821280,1469034.821280,0.000000,PASS

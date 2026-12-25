@@ -1,0 +1,4 @@
+grouping,discount_variance_explained_pct,groups,groups_with_one_discount_level
+country,61.567076,147,103
+market,1.795947,7,1
+sub_category,1.834920,17,0

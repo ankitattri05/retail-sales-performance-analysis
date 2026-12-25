@@ -1,0 +1,2 @@
+pair,rho,ci_low,ci_high,lines,bootstrap_samples
+discount vs line margin,-0.670566,-0.678087,-0.661961,51289,500

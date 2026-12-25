@@ -1,0 +1,15 @@
+metric,expected,actual,difference,tolerance,status,note
+transaction lines,51290.000000,51290.000000,0.000000,0.000000,PASS,
+unique order_id,25035.000000,25035.000000,0.000000,0.000000,PASS,
+customers,795.000000,795.000000,0.000000,0.000000,PASS,
+total sales,12642905.000000,12642905.000000,0.000000,1.000000,PASS,
+total profit,1469034.820000,1469034.821280,0.001280,0.010000,PASS,
+profit margin %,11.620000,11.619440,-0.000560,0.005000,PASS,
+average order value,505.010000,505.009187,-0.000813,0.005000,PASS,
+lines with discount above 30%,10361.000000,10361.000000,0.000000,0.000000,PASS,
+profit on discount above 30%,-793526.500000,-793526.473580,0.026420,0.050000,PASS,
+margin % at zero discount,25.320000,25.208703,-0.111297,0.005000,EXPLAINED,The BRD counts 461 fewer lines at 0% and 461 more in the 0-10% band than the CSV. Likely cause (inferred): tiny discounts were rounded to 0 in the exported CSV. See published_discount_band_comparison.csv.
+margin % above 30% discount,-51.270000,-51.271270,-0.001270,0.005000,PASS,
+Tables margin %,-8.470000,-8.465061,0.004939,0.005000,PASS,
+Southeast Asia margin %,2.020000,2.018494,-0.001506,0.005000,PASS,
+sales 2014,4300000.000000,4300041.000000,41.000000,5000.000000,PASS,
