@@ -89,4 +89,32 @@ SQL/
 ├── 02_Exploratory_Analysis.sql
 └── 03_KPI_and_Business_Analysis.sql
 
+## Data Science Extension
+
+The [DataScience](DataScience/) folder extends the original SQL and
+Power BI analysis with statistical testing, discount scenarios,
+loss-risk modelling and sales forecasting.
+
+### Notebooks
+
+1. [EDA and Statistical Analysis](DataScience/notebooks/01_eda_statistics.ipynb)
+2. [Discount Scenarios](DataScience/notebooks/02_discount_scenarios.ipynb)
+3. [Loss-Risk Modelling](DataScience/notebooks/03_loss_risk.ipynb)
+4. [Sales Forecasting](DataScience/notebooks/04_sales_forecasting.ipynb)
+
+### Key Findings
+
+- Of the lines discounted above 30%, 92.5% were loss-making.
+- A simple rule flagging discounts above 20% matched the tested
+  machine learning models on F1 in the 2014 evaluation.
+- A seasonal forecast adjusted for growth remained competitive
+  with more complex models in backtesting.
+
+The discount scenarios are estimates, not measured savings.
+The analysis shows an association between discounts and losses,
+not that discounts caused the losses.
+
+See the [full report](DataScience/REPORT.md) and
+[reproduction instructions](DataScience/README.md).
+
 
