@@ -89,6 +89,7 @@ SQL/
 ├── 02_Exploratory_Analysis.sql
 └── 03_KPI_and_Business_Analysis.sql
 
+```
 ## Data Science Extension
 
 The [DataScience](DataScience/) folder extends the original SQL and
